@@ -191,7 +191,7 @@ const names=['Computer Science','Chemistry','Mathematical Analysis I','Linear Al
 'Maximum 23 points. Wrong and blank answers earn 0. The estimated score weights all 20 questions equally. The time limit is approximate.',
 'Correct +3 · Incorrect or blank 0.',
 '15 questions in 60 minutes. Correct +2 · Incorrect or blank 0. Raw score out of 30.',
-'Correct +3 · Incorrect −0.45 · Blank 0. One question per topic.', 'Each correct answer earns 3 points. Practice scoring assumes 0 for wrong or blank answers. Up to 6 points for the midterm and attendance are separate.']
+'Correct +3 · Incorrect −0.45 · Blank 0. One question per topic.', 'Each correct answer earns 3 points. Wrong and blank answers earn 0 points. Up to 6 points for the midterm and attendance are separate.']
 let s=0,v=0,page='home',idx=0,answers=[],flags=[],end=0,elapsed=0,expired=false
 const qs=()=>bank[s][v],letter=i=>'ABCDEF'[i],variant=()=>letter(v),count=()=>answers.filter(a=>a!==null).length
 function heading(h,sub,live=false){
